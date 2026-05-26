@@ -119,4 +119,4 @@ This tool is for educational and defensive security purposes only. It does not b
 
 ## Author
 
-Built by [Your Name] — CS student focused on identity security and authentication systems.
+Built by [Sachi Mathur] — CS student focused on Cybersecurity and AI Security.
